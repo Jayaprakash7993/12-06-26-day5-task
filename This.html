@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        console.log(this)
+
+        function f1(){
+            console.log(this)
+        }
+        f1()
+
+        function f2(){
+            let name="Prakash";
+            (()=>{
+                console.log(name)
+            })()
+        }
+        f2()
+
+        let person=function f1(){
+            console.log(this)
+        }
+        person(f1)
+
+        let obj={
+            name:"Prakash"
+        }
+        console.log(obj.name)
+    </script>
+</body>
+</html>
